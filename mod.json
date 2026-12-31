@@ -1,0 +1,30 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "creador.voidraxed",
+    "name": "Voidraxed",
+    "version": "v1.0.0",
+    "developer": "creador",
+    "description": "Crea layouts y decora niveles con IA",
+    "settings": {
+        "api-key": {
+            "type": "string",
+            "name": "API Key de Gemini",
+            "default": ""
+        },
+        "model": {
+            "type": "string",
+            "name": "Modelo",
+            "default": "gemini-3.8-flash"
+        },
+        "detail": {
+            "type": "int",
+            "name": "Grosor de franja (menos = mas detalle y mas lag)",
+            "default": 6,
+            "min": 3,
+            "max": 15
+        }
+    }
+}
